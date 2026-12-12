@@ -66,8 +66,8 @@
     
         </style>
         <div class="container">
-          <h3>A stupid error is an algorithmically avoidable error. Mainly, you are stupid if you let an error that a program can detect go undetected.</h3>
-          <p>- Daniel T. Barry</p>
+          <h3>Should array indices start at 0 or 1? My compromise of 0.5 was rejected without, I thought, proper consideration.</h3>
+          <p>- Stan Kelly-Bootle</p>
         </div>
       </div>
     </foreignObject>
